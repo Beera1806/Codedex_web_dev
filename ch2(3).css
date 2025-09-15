@@ -1,0 +1,8 @@
+h1 {
+  border: 3px solid #1db954; /* width + style + color (Spotify green vibe) */
+}
+
+p {
+  font: 700 16px "Arial", sans-serif; 
+  /* weight + size + font-family (with fallback) */
+}

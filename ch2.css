@@ -1,0 +1,10 @@
+h4 {
+  text-align: center; /* centers the heading text */
+}
+
+span {
+  text-decoration-line: underline;     /* underline */
+  text-decoration-style: wavy;         /* wavy underline */
+  text-decoration-color: red;          /* underline color */
+  text-decoration-thickness: 2px;      /* underline thickness */
+}

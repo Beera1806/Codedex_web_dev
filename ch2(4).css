@@ -1,0 +1,47 @@
+/* Party Invite Styles */
+
+body {
+  background: #111; /* dark background for contrast */
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+#invite-wrapper {
+  width: 60%;
+  padding: 25px;
+  background-color: rgb(34, 34, 85); /* deep blue */
+  color: #f5f5f5; /* light text */
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+h1 {
+  font-family: "Georgia", serif;
+  text-align: center;
+  font-size: 2.5em;
+  margin-bottom: 20px;
+  text-decoration: underline wavy #ff4081;
+}
+
+#invite-text {
+  width: 85%;
+  margin: auto;
+  font-size: 1.1em;
+  line-height: 1.6;
+}
+
+#itinerary {
+  text-align: center;
+  margin-top: 30px;
+  font-weight: bold;
+  font-size: 1.2em;
+}
+
+span {
+  color: #ffcc00;
+  font-style: italic;
+  font-weight: 600;
+}
